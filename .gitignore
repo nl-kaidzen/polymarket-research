@@ -1,0 +1,9 @@
+data/
+run.log
+results.tsv
+__pycache__/
+.venv/
+*.session
+.claude/
+*.pyc
+.DS_Store
